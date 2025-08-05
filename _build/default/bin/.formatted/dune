@@ -1,0 +1,4 @@
+(executable
+ (public_name waybar-caml-plumber)
+ (name main)
+ (libraries waybar_caml_plumber unix str))

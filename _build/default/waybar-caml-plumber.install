@@ -1,0 +1,8 @@
+lib: [
+  "_build/install/default/lib/waybar-caml-plumber/META"
+  "_build/install/default/lib/waybar-caml-plumber/dune-package"
+  "_build/install/default/lib/waybar-caml-plumber/opam"
+]
+bin: [
+  "_build/install/default/bin/waybar-caml-plumber"
+]

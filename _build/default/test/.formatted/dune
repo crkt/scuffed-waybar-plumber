@@ -1,0 +1,2 @@
+(test
+ (name test_waybar_caml_plumber))
